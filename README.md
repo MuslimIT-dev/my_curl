@@ -2,18 +2,18 @@
 ***
 
 ## Task
-TODO - What is the problem? And where is the challenge?
+This project is to recreate a simple curl-like HTTP client using sockets and low-level networking. The challenge is to handle URL parsing, TCP connections, and reading responses manually.
 
 ## Description
-TODO - How have you solved the problem?
+The program solves the problem by parsing the URL, connecting to the server using sockets, sending a GET request, and printing the HTML page. All operations are done with authorized system calls without using high-level libraries or banned functions.  
 
 ## Installation
-TODO - How to install your project? npm install? make? make re?
+To install, clone the repository, compile using `make` or `make re`, and ensure gcc is available. Run `make` in your terminal to build the my_curl executable from the provided source files.  
 
 ## Usage
-TODO - How does it work?
+Run the compiled binary by providing a valid HTTP URL to fetch and display the page content.
 ```
-./my_project argument1 argument2
+./my_curl http://example.com/index.html
 ```
 
 ### The Core Team
